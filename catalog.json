@@ -2,18 +2,32 @@
   "formatVersion": 1,
   "packs": [
     {
+      "bytes": 296512611,
       "code": "VOIDSAFIO",
+      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/9d9fd45490f1318304c81c92c0252cbe5d3ebc85/packs/voidsafio.png",
       "id": "voidsafio",
-      "name": "VoidSafio",
-      "version": "3.15.0",
+      "loader": "neoforge 21.1.251",
+      "minecraft": "1.21.1",
+      "mods": 132,
       "mrpack": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/pack-voidsafio/voidsafio-e5839167.mrpack",
+      "name": "VoidSafio",
       "server": "voidsafio.minecra.fr",
       "sha512": "e58391672a2ec4c7503235b6be1ddc5ff6bfc89b10b93a334cd12b5837b4b202702cdd74120285d907eb4239351128d13275a297f78a3b73007ed1ca10dd5f49",
-      "bytes": 296512611,
-      "minecraft": "1.21.1",
-      "loader": "neoforge 21.1.251",
-      "mods": 132,
-      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/9d9fd45490f1318304c81c92c0252cbe5d3ebc85/packs/voidsafio.png"
+      "version": "3.15.0"
+    },
+    {
+      "bytes": 115948204,
+      "code": "DICKNAMICA",
+      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/602c6c0cf7f84475ae6dd0c4a1231074e18a6434/packs/dicknamica.png",
+      "id": "dicknamica",
+      "loader": "Fabric 0.19.5",
+      "minecraft": "26.3",
+      "mods": 51,
+      "mrpack": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/pack-dicknamica/dicknamica-105f9b58.mrpack",
+      "name": "dicknamica",
+      "server": null,
+      "sha512": "105f9b58a6815a5a149dd0e73cacb4a41a6c27a894e77d7a32c9e6ff3cf935cd0dcea1e5c8f594959ee5225a97ca5417f5465bc1761178b3689e437431f2350c",
+      "version": "1.0.0"
     }
   ]
 }
