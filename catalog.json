@@ -28,6 +28,20 @@
       "server": null,
       "sha512": "105f9b58a6815a5a149dd0e73cacb4a41a6c27a894e77d7a32c9e6ff3cf935cd0dcea1e5c8f594959ee5225a97ca5417f5465bc1761178b3689e437431f2350c",
       "version": "1.0.0"
+    },
+    {
+      "bytes": 108649294,
+      "code": "LUCKY",
+      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/cdd768c2e3c9664d9e766af4fff19ea0bf994546/packs/luckyniggers.png",
+      "id": "luckyniggers",
+      "loader": "NeoForge 21.1.265",
+      "minecraft": "1.21.1",
+      "mods": 31,
+      "mrpack": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/pack-luckyniggers/luckyniggers-d7a8b08c.mrpack",
+      "name": "Luckyniggers",
+      "server": null,
+      "sha512": "d7a8b08c2ed77d9b03d59d735cb24d98cd4be585d39d6c261e1a0b2c0271f45f11a2870da8a82666f1e214cb8d172e27d87f5736260c2ac1a3036e57b5a967e5",
+      "version": "1.0.0"
     }
   ]
 }
