@@ -42,6 +42,20 @@
       "server": null,
       "sha512": "d7a8b08c2ed77d9b03d59d735cb24d98cd4be585d39d6c261e1a0b2c0271f45f11a2870da8a82666f1e214cb8d172e27d87f5736260c2ac1a3036e57b5a967e5",
       "version": "1.0.0"
+    },
+    {
+      "bytes": 133593415,
+      "code": "CHABELO",
+      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/10f7956f78367964417d87bbec389f6d632e8ca1/packs/chabelo-reality.png",
+      "id": "chabelo-reality",
+      "loader": "Fabric 0.20.1",
+      "minecraft": "26.3",
+      "mods": 6,
+      "mrpack": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/pack-chabelo-reality/chabelo-reality-e7c8f2ec.mrpack",
+      "name": "Chabelo Reality",
+      "server": null,
+      "sha512": "e7c8f2ec985727ac21f86fd37b270aadb0a98419a373faa8213d8161a91d8fed9933ad0559a27df20b8457fb86a7e8b7de4bca7eb060f3a50f225234348d8d55",
+      "version": "1.0.0"
     }
   ]
 }
