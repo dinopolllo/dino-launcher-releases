@@ -1,15 +1,15 @@
 {
-  "version": "2.0.4",
-  "notes": "Dino Launcher 2.0.4",
-  "pub_date": "2026-11-25T07:25:49.077Z",
+  "version": "2.0.5-beta.1",
+  "notes": "Dino Launcher 2.0.5-beta.1",
+  "pub_date": "2026-12-16T22:02:41.929Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVRYkNieUgzekg4NFBVRkRNNFJIZmN2ME9kTjN5QUhQbUozWVRsYzA4SnkwVWduc0VJYXkxR0JpZDZGcnA4d1k1eUQxYkRPU2I3UlBYOFIzVEdQb1h5ZEFrV0Fub2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTkxMzAyCWZpbGU6RGlubyBMYXVuY2hlci5hcHAudGFyLmd6CitDSUtwc256UHdVbjJEeFA2K2JZWmNac3pseWJrRlN3RmdTNHc3VHBQY2lsbkVxSDU4K2RwZ0hYMHZ1dUY2WllyTUl6SXQxOXprczZuQkc1eFBGOURnPT0K",
-      "url": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/v2.0.4/dino-launcher_2.0.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVRYkNieUgzek16cEIwVkhtY3dvNnkzZmE2N2xyaUdtYUYzZ3RtZHByazdnbzJXN0dTVTdGUkxoSHl4ZVVlVHFPU1l0V2g3eEM2TGlZMHNsL1IzSGpwbVloWU1uQXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU4NDg4CWZpbGU6RGlubyBMYXVuY2hlci5hcHAudGFyLmd6CkVTNE9EWE1jRmpUajUyM2FHcjM5QkpDUTdyaDNxVlVRd3BOSkQ0ak5iNlJvQlFzWTZvUy8rNHBLSmRFN1ljclI4RVpjdnZUbU0xSDFrU1RGK0RqNkFRPT0K",
+      "url": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/v2.0.5-beta.1/dino-launcher_2.0.5-beta.1_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVRYkNieUgzekZ2cnkydjFmVjRVb1N4SXN2cWhFdXRuQnJVOHE5VUdMblNuMEVEK1Q4c0hmWTNEcnVuS3JBeEtFSUZuaUVESUhtUHVScjAzaTliaGdjMGgwTVBZOWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTkxNDg3CWZpbGU6RGlubyBMYXVuY2hlcl8yLjAuNF94NjQtc2V0dXAuZXhlCmxpLzNDMVBjYW1jUkp0ckppaFQ3VWxpMGJHRGEwa1FPcVUvYjdYK0liMzZRZk5rOStIenkvczZMQ1Frbk53RVIwSGVDMWdudmhLdkU2cElrdWkxQkFRPT0K",
-      "url": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/v2.0.4/dino-launcher_2.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVRYkNieUgzekJlZ01RNy80QmN2SUhSRHlqaGdCR3lxclV6aW9ITzNodkYrRHIwQmVFRndqWWtXeE0xMk9yWVpKNERLVEVPMHdxaGxHRGlIeHNDSzNJRUhMUmR2S2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU3ODk4CWZpbGU6RGlubyBMYXVuY2hlcl8yLjAuNS1iZXRhLjFfeDY0LXNldHVwLmV4ZQo2NE5LdjlwemJEWTBtSzJUKzc3TURHdEFmdnl0YWc0NkFsVFVjdGNMSDhEdmhkQmlmVUtyNDN3QmpRa1BTTFRUcHNma3N3WlQ1MVE5QnYyc0QwWDlBZz09Cg==",
+      "url": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/v2.0.5-beta.1/dino-launcher_2.0.5-beta.1_x64-setup.exe"
     }
   }
 }
