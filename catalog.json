@@ -56,6 +56,20 @@
       "server": null,
       "sha512": "e7c8f2ec985727ac21f86fd37b270aadb0a98419a373faa8213d8161a91d8fed9933ad0559a27df20b8457fb86a7e8b7de4bca7eb060f3a50f225234348d8d55",
       "version": "1.0.0"
+    },
+    {
+      "bytes": 118115351,
+      "code": "SMP",
+      "icon": "https://raw.githubusercontent.com/dinopolllo/dino-launcher-releases/a91447b5281035263736b4cd18b954d63866118e/packs/optimizaoh.png",
+      "id": "optimizaoh",
+      "loader": "Fabric 0.19.5",
+      "minecraft": "26.3",
+      "mods": 52,
+      "mrpack": "https://github.com/dinopolllo/dino-launcher-releases/releases/download/pack-optimizaoh/optimizaoh-a6c834b5.mrpack",
+      "name": "Optimizaoh",
+      "server": "mcgraw-technique.tun.ply.gg",
+      "sha512": "a6c834b545b140e9cb6de74979194a6be3fd50433af9dd8ee9cd484fe00c64770905f3b8f9a4280efb04f1a6eeb81fb233b9b7e4a40ef4bf35fbcd4a0aeab60a",
+      "version": "1.0.0"
     }
   ]
 }
